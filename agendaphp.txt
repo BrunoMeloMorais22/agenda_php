@@ -1,0 +1,46 @@
+				AGENDA EM PHP
+
+
+
+Como eu desenvolveria uma agenda em PHP? Eu criaria um sistema simples onde o usuário pudesse adicionar, editar, atualizar, excluir compromissos. O sistema funcionaria através de formulários HTMl conectados com PHP e um banco de dados.
+
+Essa seria a estrutura do projeto:
+
+index.php
+adicionar.php
+salvar.php
+editar.php
+excluir.php
+conexão.php
+
+Eu criaria um banco de dados(MySQL) para guardar, editar, atualizar ou excluir compromissos.
+
+colunas: id, titulo, descrição, data, horário
+
+
+
+
+1-) Adicionar compromisso: Eu criaria um formulário para que o usuário pudesse inserir as informações do compromisso
+
+2-) Salvar os dados com PHP: Esse arquivo receberia os dados do formulário e salvaria no banco de dados.
+
+3-) Mostrar compromissos: No arquivo principal(index.php) eu faria uma consulta para mostrar todos os compromissos.
+
+4-) Editar compromissos: Para conseguirmos editar um compromisso, primeiro é necessário buscar os dados existentes no banco de dados e mostrá-los em um formulário para que o usuário possa alterar as informações
+
+5-) Atualizar compromissos: Depois de editado, o formulário envia os dados para o arquivo atualizar.php, que será responsável por atualizar as informações no banco de dados.
+
+6-) Excluir compromisso: Para excluir um compromisso, o sistema precisa saber o id do registro que será removido. Para que possamos pegar esse "id" pode existir um botão ou link de exclusão.
+
+
+A agenda desenvolvida em PHP permite que o usuário organize seus compromissos de forma simples e prática. Utilizando PHP para a lógica, HTML para a interface e MySQL para armazenamento, é possível criar um sistema funcional onde os compromissos podem ser adicionados, visualizados, editados e excluídos.
+
+
+
+
+
+
+
+
+
+
